@@ -44,9 +44,12 @@ dnf5 config-manager setopt fedora-multimedia.priority=90
 mv /usr/etc/containers/policy.json /etc/containers/policy.json
 
 # Use Signed Kernel and Versionlock
-for pkg in kernel kernel-core kernel-modules kernel-modules-core kernel-modules-extra; do
+for pkg in kernel kernel-core kernel-modules kernel-modules-core kernel-modules-extra kernel-tools kernel-tools-libs; do
     rpm --erase $pkg --nodeps
 done
+
+# some files in here are not owned by any of the kernel-* pacakges
+rm -rf /usr/lib/modules
 
 KERNEL_VERSION="$(find /tmp/kernel-rpms/kernel-core-*.rpm -prune -printf "%f\n" | sed 's/kernel-core-//g;s/.rpm//g')"
 
