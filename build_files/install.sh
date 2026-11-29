@@ -43,10 +43,25 @@ dnf5 config-manager setopt fedora-multimedia.priority=90
 # Replace podman provided policy.json with ublue-os one.
 mv /usr/etc/containers/policy.json /etc/containers/policy.json
 
+# in all images
+KERNEL_PKGS=(kernel kernel-{core,modules,modules-core,modules-extra})
+
+# not in base and only in silverblue/kinoite
+KERNEL_PKGS_EXTRA=(kernel-{tools-libs,tools})
+
+if [[ "$IMAGE_NAME" != "base" ]]; then
+  KERNEL_PKGS+=("${KERNEL_PKGS_EXTRA[@]}")
+fi
+
+echo "${KERNEL_PKGS[@]}"
+
 # Use Signed Kernel and Versionlock
-for pkg in kernel kernel-core kernel-modules kernel-modules-core kernel-modules-extra; do
+for pkg in "${KERNEL_PKGS[@]}"; do
     rpm --erase $pkg --nodeps
 done
+
+# some files in here are not owned by any of the kernel-* pacakges
+rm -rf /usr/lib/modules
 
 KERNEL_VERSION="$(find /tmp/kernel-rpms/kernel-core-*.rpm -prune -printf "%f\n" | sed 's/kernel-core-//g;s/.rpm//g')"
 
@@ -77,6 +92,10 @@ cd /usr/lib/kernel/install.d \
 # instead of shims, could skip scriptlets: dnf install -y --setopt=tsflags=noscripts
 # but skipping all scriptlets for kernel install may not be safe
 dnf5 -y install "${KERNEL_RPMS[@]}"
+
+# debugging
+rpm -qa "kernel*"
+ls -l /usr/lib/modules/
 
 # restore kernel install
 mv -f 05-rpmostree.install.bak 05-rpmostree.install \
