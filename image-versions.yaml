@@ -3,33 +3,33 @@ images:
   - name: akmods-44
     image: ghcr.io/ublue-os/akmods
     tag: main-44
-    digest: sha256:b00c0dcdf29a877118639b21ba34ed3e9b14adab6e317ffef13704aa8995049d
+    digest: sha256:a659e3b0d8208c746179d857ff6c5ca16b603975a9a08c868e8521ffdd59ede6
   - name: base-atomic-44
     image: quay.io/fedora-ostree-desktops/base-atomic
     tag: 44
-    digest: sha256:a3867c0be47400f941c32d4069b66e47b7d9b2260920f498d524623554eabf72
+    digest: sha256:3b0c0c6db29839f19b269de5f74326899e7c0f2568bb084b087a25587dfcaa5b
   - name: silverblue-44
     image: quay.io/fedora-ostree-desktops/silverblue
     tag: 44
-    digest: sha256:f09aadbaa0e63f919183e1ffa3b7b8ca7b1013b9d3c96ec2b3787c2d3a70b578
+    digest: sha256:806e1723c7ed988dadd274bad96ad832eb4e4626c048c40d5b83cdfad7592537
   - name: kinoite-44
     image: quay.io/fedora-ostree-desktops/kinoite
     tag: 44
-    digest: sha256:819a431eb7e1ac265cbcb9d13c8de3ca539feb1619431367e6e01ffa2343d1e2
+    digest: sha256:752f36dadd6582bf10dd1cd62d99a84204e55280c85c89e84fa44ad760ee859e
   # Fedora 45
   - name: akmods-45
     image: ghcr.io/ublue-os/akmods
     tag: main-45
-    digest: sha256:830a78a64a42d86aae546c75cb76d509472072985be11c3480a794b04f523d15
+    digest: sha256:866f260a24446b4eb0fcd908018aadc518ef826c0c7b7816fcef3a8836deb85a
   - name: base-atomic-45
     image: quay.io/fedora-ostree-desktops/base-atomic
     tag: 45
-    digest: sha256:0f861ecb5eaa63b67c61a332442d55e1750bd20476de895ac3e27224a7d13916
+    digest: sha256:6425035b4155636b12183207045a306d1e80e94be259e1743681fb17d7492276
   - name: silverblue-45
     image: quay.io/fedora-ostree-desktops/silverblue
     tag: 45
-    digest: sha256:f6a76ebc45e8955d7f4a062efca046aaae99d79b114719dcdc73192d49cdaaa6
+    digest: sha256:2c29c4c3dc8fcdfe21a40bdd71f71dcac596da40bb5a4a158f58651bd2cbf833
   - name: kinoite-45
     image: quay.io/fedora-ostree-desktops/kinoite
     tag: 45
-    digest: sha256:8d205a1bb5cc5ad617a02055fde8d7e1414242d6f2ddcc107ce7ecfa24a9859d
+    digest: sha256:fc2077f4e4de993a53accb4b864ce8ea1812f76825a9facb1bff4b8cfac9fe2f
