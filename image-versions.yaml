@@ -28,8 +28,8 @@ images:
   - name: silverblue-45
     image: quay.io/fedora-ostree-desktops/silverblue
     tag: 45
-    digest: sha256:85d60326584c1220e06dbc01619560cfc62d42bbb56ffdde30242092c04d7438
+    digest: sha256:586d76be6a429e1716462c499364dc309c053a67740c6f17c84adebdc15965a6
   - name: kinoite-45
     image: quay.io/fedora-ostree-desktops/kinoite
     tag: 45
-    digest: sha256:9580cc38c2c640ff0e48b568f6249887850185e80d89e05e067190fbc2f918bc
+    digest: sha256:6a7b13560a644b8dac319efb8549d7a906c1f6181d55c7287cea1e0c6cbdf95e
