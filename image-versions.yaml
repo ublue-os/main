@@ -7,15 +7,15 @@ images:
   - name: base-atomic-44
     image: quay.io/fedora-ostree-desktops/base-atomic
     tag: 44
-    digest: sha256:55c2e2dba145b359a06e52cbdcf3a9739bdd6a6c57f0d7260b21a67092ed2c19
+    digest: sha256:26bf079b01cbadb009eba41eca57f853d5e0d11b7ce3682697d0022452d3baaf
   - name: silverblue-44
     image: quay.io/fedora-ostree-desktops/silverblue
     tag: 44
-    digest: sha256:ec4bef61cf98c023ffadc1789afe0c3d92505ffbd0ab7b9ae18600dd87cd5dc5
+    digest: sha256:42e32d640771771b4323889c037276a2b468aa46416d08765995a6908050fe72
   - name: kinoite-44
     image: quay.io/fedora-ostree-desktops/kinoite
     tag: 44
-    digest: sha256:874c1d66eea6f3a714ebeaedf4b212e5e27e68bd856e30a5f6cb1e24497a057e
+    digest: sha256:bd954216861fa67a702836bb92699c31305dc097dfe686b5d995b06e0e8d6a8f
   # Fedora 45
   - name: akmods-45
     image: ghcr.io/ublue-os/akmods
