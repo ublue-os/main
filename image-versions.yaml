@@ -24,12 +24,12 @@ images:
   - name: base-atomic-45
     image: quay.io/fedora-ostree-desktops/base-atomic
     tag: 45
-    digest: sha256:15904a050a5f38683e3c35ad6ca1f944900e9c18280af66292cb32704a7d8c24
+    digest: sha256:c2c54f2f76f65400660072a1aec79bc050e5f8fe4b23629bc91e23bc033ea4ec
   - name: silverblue-45
     image: quay.io/fedora-ostree-desktops/silverblue
     tag: 45
-    digest: sha256:586d76be6a429e1716462c499364dc309c053a67740c6f17c84adebdc15965a6
+    digest: sha256:dfbcc543862c4067042995c8e64d7b6269f666e8ea7456a58e84bdfead73c78b
   - name: kinoite-45
     image: quay.io/fedora-ostree-desktops/kinoite
     tag: 45
-    digest: sha256:6a7b13560a644b8dac319efb8549d7a906c1f6181d55c7287cea1e0c6cbdf95e
+    digest: sha256:6e589159f6be5f886d67a2f83aaa147572c8dc4077fcebb1279c9aac9e0420f9
