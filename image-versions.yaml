@@ -20,7 +20,7 @@ images:
   - name: akmods-45
     image: ghcr.io/ublue-os/akmods
     tag: main-45
-    digest: sha256:c77e9384ede51e513a653b6ff92091fcbf9405e6fa564bd0b3e94719d398dea0
+    digest: sha256:74c8dba6d4fe864b8eacda8fe6cd8bf9ae01f180e96c95684e74852b71ac981d
   - name: base-atomic-45
     image: quay.io/fedora-ostree-desktops/base-atomic
     tag: 45
