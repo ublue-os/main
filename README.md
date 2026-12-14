@@ -1,7 +1,9 @@
 # NOTICE 14 December 2026
 
 **Base image retirement**
-This repository no longer builds or updates `base-main`. Existing tags remain published. Installed systems are not migrated automatically. For new builds, use `silverblue-main`, `kinoite-main`, or `quay.io/fedora/fedora-bootc` if you need a base without a desktop.
+This repository no longer builds or updates `base-main`. Universal Blue's desktop images in this repository now build on `quay.io/fedora-remix-atomic-desktops-preview`, which does not provide a `base` variant. Existing tags remain published. Installed systems are not migrated automatically.
+
+For new builds, use `silverblue-main` or `kinoite-main`, or look for other variants such as Sway and XFCE in the [Fedora Remix Atomic Desktops preview registry](https://quay.io/organization/fedora-remix-atomic-desktops-preview). For a minimal image without a desktop, use `quay.io/fedora/fedora-bootc`.
 
 # NOTICE 7 November 2026
 
