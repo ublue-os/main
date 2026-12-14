@@ -35,7 +35,6 @@ image-file := justfile_dir() / "image-versions.yaml"
 
 [private]
 images := '(
-    ["base"]="base-atomic"
     ["silverblue"]="silverblue"
     ["kinoite"]="kinoite"
 )'

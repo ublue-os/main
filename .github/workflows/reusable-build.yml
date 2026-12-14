@@ -7,7 +7,7 @@ on:
         required: true
         type: string
       image_name:
-        description: "The name of the image to build.  E.G. base, silverblue"
+        description: "The name of the image to build: silverblue or kinoite."
         required: true
         type: string
       image_variant:

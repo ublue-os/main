@@ -1,3 +1,8 @@
+# NOTICE 14 December 2026
+
+**Base image retirement**
+This repository no longer builds or updates `base-main`. Existing tags remain published. Installed systems are not migrated automatically. For new builds, use `silverblue-main`, `kinoite-main`, or `quay.io/fedora/fedora-bootc` if you need a base without a desktop.
+
 # NOTICE 7 November 2026
 
 **NVIDIA image retirement**
@@ -19,7 +24,7 @@ A common main image for all other uBlue images, with minimal (but important) adj
 
 Deprecation Notice: Universal Blue is trimming support for intermediate images (such as those built in main) which are not used in our project's final images (Aurora, Bazzite, Bluefin).
 
-As of September 2025, this repo will only build base, kinoite, and silverblue images.
+This repo builds Kinoite and Silverblue images.
 
 # Documentation
 

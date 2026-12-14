@@ -4,10 +4,6 @@ images:
     image: ghcr.io/ublue-os/akmods
     tag: main-44
     digest: sha256:96422bc6c3b7e5b9b8832d90cd40385d84d3af8fcffac9ff8cfed7bd8dedb955
-  - name: base-atomic-44
-    image: quay.io/fedora-ostree-desktops/base-atomic
-    tag: 44
-    digest: sha256:d5938293a458ecb3f19963b8ca616c2b5a7b6ed61f378c9cdc53e6955222b59b
   - name: silverblue-44
     image: quay.io/fedora-ostree-desktops/silverblue
     tag: 44
@@ -21,10 +17,6 @@ images:
     image: ghcr.io/ublue-os/akmods
     tag: main-45
     digest: sha256:74c8dba6d4fe864b8eacda8fe6cd8bf9ae01f180e96c95684e74852b71ac981d
-  - name: base-atomic-45
-    image: quay.io/fedora-ostree-desktops/base-atomic
-    tag: 45
-    digest: sha256:7d399f2ccf42d686b649a2d25d4149f6d26dbb037a00ceaaad0e784516ddb407
   - name: silverblue-45
     image: quay.io/fedora-ostree-desktops/silverblue
     tag: 45
