@@ -48,6 +48,7 @@
                 "powerstat",
                 "smartmontools",
                 "solaar-udev",
+                "speech-dispatcher-utils",
                 "squashfs-tools",
                 "symlinks",
                 "tcpdump",
@@ -71,7 +72,8 @@
             "kinoite": [
                 "icoutils",
                 "kate",
-                "ksshaskpass"
+                "ksshaskpass",
+                "plasma-browser-integration"
             ]
         },
         "exclude": {

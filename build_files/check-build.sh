@@ -2,7 +2,7 @@
 
 set -eoux pipefail
 
-# This provides VARIANT_ID and VERSION_ID
+# This provides VERSION_ID.
 source /etc/os-release
 
 IMPORTANT_PACKAGES=(
@@ -11,7 +11,7 @@ IMPORTANT_PACKAGES=(
     wireplumber
 )
 
-case "${VARIANT_ID:-}" in
+case "$IMAGE_NAME" in
 "silverblue")
     IMPORTANT_PACKAGES+=(
         gdm

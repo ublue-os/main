@@ -43,15 +43,7 @@ dnf5 config-manager setopt fedora-multimedia.priority=90
 # Replace podman provided policy.json with ublue-os one.
 mv /usr/etc/containers/policy.json /etc/containers/policy.json
 
-# in all images
-KERNEL_PKGS=(kernel kernel-{core,modules,modules-core,modules-extra})
-
-# not in base and only in silverblue/kinoite
-KERNEL_PKGS_EXTRA=(kernel-{tools-libs,tools})
-
-if [[ "$IMAGE_NAME" != "base" ]]; then
-  KERNEL_PKGS+=("${KERNEL_PKGS_EXTRA[@]}")
-fi
+KERNEL_PKGS=(kernel kernel-{core,modules,modules-core,modules-extra,tools-libs,tools})
 
 echo "${KERNEL_PKGS[@]}"
 

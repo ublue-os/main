@@ -23,8 +23,10 @@ IMAGE_REGISTRY := "ghcr.io" / org
 # Upstream
 
 [private]
-source_org := "fedora-ostree-desktops"
+source_org := "fedora-remix-atomic-desktops-preview"
 source_registry := "quay.io" / source_org
+[private]
+source_key := "https://forge.fedoraproject.org/atomic-desktops/remix-preview/raw/branch/main/quay.io-fedora-remix-atomic-desktops-preview.pub"
 
 # Image File
 
@@ -35,9 +37,8 @@ image-file := justfile_dir() / "image-versions.yaml"
 
 [private]
 images := '(
-    ["base"]="base-atomic"
-    ["silverblue"]="silverblue"
-    ["kinoite"]="kinoite"
+    ["silverblue"]="gnome"
+    ["kinoite"]="kde"
 )'
 
 # Fedora Versions
@@ -172,7 +173,7 @@ build-container $image_name="" $fedora_version="" $variant="" $github="":
 
     # Verify Source Containers
     {{ just }} verify-container "akmods@$AKMODS_DIGEST"
-    {{ just }} verify-container "$source_image_name@$BASE_IMAGE_DIGEST" "{{ source_registry }}" "https://gitlab.com/fedora/ostree/ci-test/-/raw/main/quay.io-fedora-ostree-desktops.pub?ref_type=heads"
+    {{ just }} verify-container "$source_image_name@$BASE_IMAGE_DIGEST" "{{ source_registry }}" "{{ source_key }}"
 
     # Tags
     declare -A gen_tags="($({{ just }} gen-tags $image_name $fedora_version $variant))"
@@ -442,10 +443,10 @@ verify-source-images $fedora_version="":
                 container="${image#"$registry"/}@$digest"
                 key="https://raw.githubusercontent.com/ublue-os/main/main/cosign.pub"
                 ;;
-            quay.io/fedora-ostree-desktops/*)
-                registry="quay.io/fedora-ostree-desktops"
+            "{{ source_registry }}"/*)
+                registry="{{ source_registry }}"
                 container="${image#"$registry"/}@$digest"
-                key="https://gitlab.com/fedora/ostree/ci-test/-/raw/main/quay.io-fedora-ostree-desktops.pub?ref_type=heads"
+                key="{{ source_key }}"
                 ;;
             *)
                 echo "No trusted signing key configured for $image." >&2

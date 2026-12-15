@@ -4,32 +4,24 @@ images:
     image: ghcr.io/ublue-os/akmods
     tag: main-44
     digest: sha256:96422bc6c3b7e5b9b8832d90cd40385d84d3af8fcffac9ff8cfed7bd8dedb955
-  - name: base-atomic-44
-    image: quay.io/fedora-ostree-desktops/base-atomic
+  - name: gnome-44
+    image: quay.io/fedora-remix-atomic-desktops-preview/gnome
     tag: 44
-    digest: sha256:d5938293a458ecb3f19963b8ca616c2b5a7b6ed61f378c9cdc53e6955222b59b
-  - name: silverblue-44
-    image: quay.io/fedora-ostree-desktops/silverblue
+    digest: sha256:d90e732540bfc31ac3883663c800f29b8da8d67cbca53efc42088419e9bb7774
+  - name: kde-44
+    image: quay.io/fedora-remix-atomic-desktops-preview/kde
     tag: 44
-    digest: sha256:a4ba68f361e86109253f909868aa05ae0334755edbc367f8cb9264feea14b92f
-  - name: kinoite-44
-    image: quay.io/fedora-ostree-desktops/kinoite
-    tag: 44
-    digest: sha256:d71d9ef2e3b77bda06823cd8af6c95bc35dfc785cdb261d52f9e494e272a5ea3
+    digest: sha256:9d5fa0f5f9b118b951187b4a2223196e4845be7110c7b15012156f67b22ec15e
   # Fedora 45
   - name: akmods-45
     image: ghcr.io/ublue-os/akmods
     tag: main-45
     digest: sha256:74c8dba6d4fe864b8eacda8fe6cd8bf9ae01f180e96c95684e74852b71ac981d
-  - name: base-atomic-45
-    image: quay.io/fedora-ostree-desktops/base-atomic
+  - name: gnome-45
+    image: quay.io/fedora-remix-atomic-desktops-preview/gnome
     tag: 45
-    digest: sha256:7d399f2ccf42d686b649a2d25d4149f6d26dbb037a00ceaaad0e784516ddb407
-  - name: silverblue-45
-    image: quay.io/fedora-ostree-desktops/silverblue
+    digest: sha256:8e7373eb53fd0d1ba4c9f28e130fe24df64aa216e33227eddc74e3442d72fb68
+  - name: kde-45
+    image: quay.io/fedora-remix-atomic-desktops-preview/kde
     tag: 45
-    digest: sha256:eaa75d0add56ed34ea2757525443b8dd3643a44e4db528d1834338bbf91618c1
-  - name: kinoite-45
-    image: quay.io/fedora-ostree-desktops/kinoite
-    tag: 45
-    digest: sha256:a76b2da5deb3ed8965889ed838f2c10b93fa309cb6ada029316bc65674118c8d
+    digest: sha256:bf284fcfdc3a75c1076f53cd1b90ea134f00583f43a2fe0664a9146f660a68b3
