@@ -53,6 +53,7 @@
                 "symlinks",
                 "tcpdump",
                 "tmux",
+                "toolbox",
                 "traceroute",
                 "usbmuxd",
                 "vim",
