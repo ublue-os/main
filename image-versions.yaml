@@ -7,11 +7,11 @@ images:
   - name: gnome-44
     image: quay.io/fedora-remix-atomic-desktops-preview/gnome
     tag: 44
-    digest: sha256:4d42855499cc024e15920a5acb53650546638e9c6d9de3e03b4af97474c8f93d
+    digest: sha256:a0e3dac6f2fce9c42d97cd85967d0c9dc70dc8034408543cb33a0f0f3796dea5
   - name: kde-44
     image: quay.io/fedora-remix-atomic-desktops-preview/kde
     tag: 44
-    digest: sha256:5b57e63770582f061e59fa4a640d83c76f3679ab687ea904a7d8df52f429fe71
+    digest: sha256:aff624b03e2813f99f5e3379373f34c84cf00c8e927286aa4306383fea1b7211
   # Fedora 45
   - name: akmods-45
     image: ghcr.io/ublue-os/akmods
@@ -20,8 +20,8 @@ images:
   - name: gnome-45
     image: quay.io/fedora-remix-atomic-desktops-preview/gnome
     tag: 45
-    digest: sha256:e53ed7befebd95343fa5a7f20ed782e9745bd67e28cea1fc0f1584f4780fe2fc
+    digest: sha256:ff2459835c21a06e26f4cfe48d9784de77694bdb6056350bfb404a9b50b9096a
   - name: kde-45
     image: quay.io/fedora-remix-atomic-desktops-preview/kde
     tag: 45
-    digest: sha256:ab7fe5594038056ca4588c14cac43eaae931b2d9daebca2e73292ffc1fd24c48
+    digest: sha256:88002aae98a8dab7d6b0d8a3ecdbf2370c9f17873e4f9fabb807163b798c986e
