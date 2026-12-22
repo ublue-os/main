@@ -3,7 +3,7 @@ images:
   - name: akmods-44
     image: ghcr.io/ublue-os/akmods
     tag: main-44
-    digest: sha256:6a51342bf71c474dab583dfd01e88d698e75d7d03cf9f1b444e992bd954d0766
+    digest: sha256:b271d37ed8443dad7d755d1a54c73cba592228b7c38a1f0294da3f1c84c71d7c
   - name: gnome-44
     image: quay.io/fedora-remix-atomic-desktops-preview/gnome
     tag: 44
